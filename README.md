@@ -71,9 +71,3 @@ All steps are implemented in **`Main.ipynb`**:
   - `seaborn`
 
 ---
-
-## ⚙️ Setup & Installation
-
-### 1️⃣ Clone the repository
-
-```bash
